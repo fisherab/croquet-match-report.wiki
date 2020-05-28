@@ -1,0 +1,1 @@
+A league manager can add, edit or delete any match, team or player.
