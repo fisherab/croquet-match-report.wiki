@@ -1,1 +1,1 @@
-A league manager can add, edit or delete any match, team or player.
+A league manager can add, edit or delete any match, team or player. Ideally the report managers will do most things and the league manager just fixes things when they go wrong. At the beginning of the season he may decide to move a team between the N and S divisions and should inform which division a new team should play in.
