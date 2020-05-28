@@ -1,0 +1,1 @@
+A Report Manager is able to create players, teams and matches. He may edit or delete those he has created but may not modify those created by anyone else.
