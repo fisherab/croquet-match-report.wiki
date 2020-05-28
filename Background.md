@@ -1,0 +1,1 @@
+A new role has been added - that of the report manager. A report manager should be associated with each team though the report manager may be responsible for multiple teams within a club. 
