@@ -38,12 +38,12 @@ Define IGs. Games, Hoops and TPs
 - Points = Win * 2 + Draw and Sort Order 1
 - Fix has Sort Order 3
 ## Player Metrics
-AC Handicap with variable ac
-GC Handicap with variable gc
-User name "This field should be set only for those players registered on this website and who can login."
+- AC Handicap with variable ac
+- GC Handicap with variable gc
+- Username "This field should be set only for those players registered on this website and who can login."
 ## Event Specs
-Away Captain
-Home Captain "The captain of the home team who must approve the results"
+- Away Captain
+- Home Captain "The captain of the home team who must approve the results"
 
 
 
