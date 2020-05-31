@@ -5,7 +5,7 @@ A Report Manager is able to create players, teams and matches. He may edit or de
 - In the details panel on the right:
     - Enter all the leagues in which the team will be playing. Many clubs have a team name dedicated to each league so there will often be only one league to mention here.
     - Add the current season to the seasons box
-    - Ignore the est of this box: Site URL, Redirect, Short Name and Abbreviation
+    - Ignore the rest of this box: Site URL, Redirect, Short Name and Abbreviation
 - Set a logo. Unless your team belongs to a new club you will probably find your logo in the media library
 - Publish the team.
 ## For each player:
@@ -14,10 +14,12 @@ A Report Manager is able to create players, teams and matches. He may edit or de
     - Ignore squad number and nationality
     - Enter the current teams of the player
     - Optionally add the past teams of the player. A team should not be present in both the current and past teams.
-    - Set all the leagues the player may be playing in.
-    - If the player is playing this season then add the current season to the seasons.
+    - Ignore the leagues the player may be playing in.
+    - Ignore the seasons
 - Finally in the metrics section enter the player's AC and GC handicaps and if the player has a login on the website enter the username of that player.
 - Publish the player
+
+If there are a number of players to add then you might find it convenient to ignore the teams for initial entry and then use the bulk update feature described below to set the teams.
 
 Those players with a login may create their own player object - but should then maintain it.
 ## For each match:
